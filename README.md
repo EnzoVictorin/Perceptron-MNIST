@@ -22,3 +22,7 @@ Ce script va chercher parmis des combinaisons d'hyperparametres, celle où la pr
 ```bash
 python3 src/HyperparameterGridSearch.py
 ```
+
+Résultats 16/04/2026
+Meilleurs paramètres : {'activation': 'relu', 'alpha': 0.001, 'hidden_layer_sizes': (128, 64), 'learning_rate_init': 0.1, 'solver': 'sgd'}
+Meilleur score : 0.9793166666666666
