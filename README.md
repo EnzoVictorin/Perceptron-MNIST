@@ -2,11 +2,17 @@
 
 Ce projet montre une application des perceptrons multi-couche: la reconnaissance de chiffres manuscrits. Pour cela, nous utilisons le dataset MNIST, contenant 60 000 échantillons d'écriture manuscrite de chiffre.
 
-## Comment utiliser ?
+## Installation
 
 ```bash
 source sklearn-env/bin/activate
 pip install -r requirements.txt
+```
+
+### Interface de dessin
+
+```bash
+python3 src/App.py
 ```
 
 ### Afficher un échantillon d'écriture du dataset

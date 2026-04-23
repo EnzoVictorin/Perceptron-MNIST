@@ -5,6 +5,7 @@ from os.path  import join
 
 #
 # MNIST Data Loader Class
+# Source: https://www.kaggle.com/datasets/hojjatk/mnist-dataset/data
 #
 class MnistDataloader(object):
     def __init__(self):
